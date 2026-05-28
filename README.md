@@ -1,25 +1,34 @@
-### Hi there 👋
+### Hi there 👋 I'm omeco4christ
 
-<!--
-**omeco4christ/omeco4christ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an experienced software engineer and the **Lead Developer** at **ZeroTen Technologies LTD** and **ZeroTen Technologies UK LTD**. I specialize in building scalable applications, leading technical teams, and architecting robust software solutions.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 🔭 **I’m currently working on:** Scaling core products and managing development pipelines for ZeroTen Technologies.
+- 🌱 **I’m currently learning:** Advanced system architecture, cloud-native technologies, and optimizing team workflows.
+- 👯 **I’m looking to collaborate on:** Innovative open-source projects or tech partnerships.
+- 💬 **Ask me about:** Software architecture, team leadership, full-stack development, and tech stacks.
+- 📫 **How to reach me:** [Insert your LinkedIn link or Email here]
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+* **Languages:** JavaScript, TypeScript, Python, HTML/CSS (Add your favorites here!)
+* **Frameworks & Libraries:** Node.js, React, Express (Add yours here!)
+* **Databases:** PostgreSQL, MongoDB, MySQL
+* **DevOps & Tools:** Git, GitHub, Docker, AWS / Azure
+
+---
+
+### 📈 GitHub Stats
+
+| ![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=omeco4christ&show_icons=true&theme=radial) | ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=omeco4christ&layout=compact&theme=radial) |
+| :---: | :---: |
+
+---
+
+### ⚡ Fun Fact
+When I'm not writing code or leading stand-ups, I'm usually... [insert a hobby, e.g., exploring new tech gadgets, reading, or drinking way too much coffee!]
