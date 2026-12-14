@@ -10,7 +10,7 @@
 
 **I architect, engineer, and build technology that solves real-world problems.**
 
-I'm Ome Chukwuemeka, a Solutions Architect, Lead Developer, technology entrepreneur, and founder of **ZeroTen Technologies**. My work sits at the intersection of software engineering, financial technology, cloud infrastructure, enterprise systems, and digital product innovation.
+I'm Ome Chukwuemeka, a Solutions Architect, Lead Developer, technology entrepreneur, and founder of ZeroTen Technologies. My work sits at the intersection of software engineering, financial technology, cloud infrastructure, enterprise systems, and digital product innovation.
 
 I enjoy taking complex ideas from conception to production — designing architectures, engineering backend systems, building intuitive applications, integrating APIs, and developing platforms that can scale to serve businesses and millions of users.
 
@@ -22,14 +22,15 @@ Beyond technology, I serve as a pastor and founder of **Rhema Parish Worldwide**
 
 ## 🚀 About Me
 
-- 🏢 **Founder & Lead Developer** at [ZeroTen Technologies Ltd](https://omechukwuemeka.com).
+- 🏢 **Founder & Lead Developer** at ZeroTen Technologies Ltd and ZeroTen Technologies UK Ltd.
 - 🌍 Building technology businesses and digital products for African and international markets.
-- 🏗️ **Solutions Architect** specializing in scalable software systems, backend engineering, and application architecture.
+- 🏗️ **Solutions Architect** specialising in scalable software systems, backend engineering, and application architecture.
 - 💳 **FinTech Developer** working on financial applications, payment integrations, digital banking infrastructure, and financial technology products.
 - ☁️ **Cloud & Infrastructure Engineer** interested in cloud platforms, hosting infrastructure, server management, and deployment automation.
 - 🔓 **Open-Source Contributor** to [Tazama](https://tazama.org), an open-source financial crime monitoring initiative, including work on its Config Service.
 - 📱 **Full-Stack & Mobile Developer** building web applications, cross-platform mobile applications, and desktop software.
 - 🎮 Interested in game development, interactive systems, and emerging technologies.
+- 🎓 **Coding Educator** passionate about helping people acquire practical software development skills.
 - ⛪ **Founder & Pastor** at Rhema Parish Worldwide.
 
 My philosophy is simple:
@@ -40,15 +41,15 @@ My philosophy is simple:
 
 ## 🏢 Companies & Ventures
 
-I am involved in building technology businesses and products across multiple industries.
+I am involved in building technology businesses and digital products across multiple industries.
 
-### ZeroTen Technologies
+### 1. ZeroTen Technologies Ltd
 
-**A software engineering and technology company.**
+🌐 [zerotenweb.com.ng](https://zerotenweb.com.ng)
 
-ZeroTen Technologies builds digital products, enterprise software, websites, mobile applications, business automation solutions, and custom technology infrastructure.
+A Nigerian software engineering and technology company focused on building digital products, enterprise software, websites, mobile applications, business automation solutions, and custom technology infrastructure.
 
-Our focus includes:
+Our areas of focus include:
 
 - Custom software development.
 - Enterprise application development.
@@ -59,33 +60,75 @@ Our focus includes:
 - API development and integrations.
 - E-commerce and business automation.
 
-### ZeroTen Cloud & ZeroTen Host
+### 2. ZeroTen Technologies UK Ltd
 
-Cloud infrastructure and web hosting initiatives focused on making hosting, deployment, and digital infrastructure more accessible to businesses and developers.
+🌐 [zerotenweb.co.uk](https://zerotenweb.co.uk)
 
-### Product Innovation
+The United Kingdom arm of ZeroTen Technologies, established to serve businesses, entrepreneurs, startups, and organisations in the UK and international markets.
 
-I also explore and develop independent technology products, SaaS platforms, fintech applications, developer tools, and digital marketplaces.
+Our focus includes:
+
+- Website and e-commerce development.
+- Mobile application development.
+- Custom software engineering.
+- Digital business transformation.
+- SaaS development.
+- Technology consulting.
+- Digital solutions for small and medium-sized businesses.
+
+### 3. ZeroTen Cloud
+
+🌐 [zerotencloud.com](https://zerotencloud.com)
+
+A cloud infrastructure initiative focused on providing computing resources and infrastructure services to developers, businesses, and organisations.
+
+### 4. ZeroTen Host
+
+🌐 [zerotenhost.com](https://zerotenhost.com)
+
+A web hosting brand focused on making website hosting and online infrastructure accessible to individuals, developers, entrepreneurs, and businesses.
+
+### 5. Rhema Parish Worldwide
+
+🌐 [rhemaparish.org](https://rhemaparish.org)
+
+A Christian ministry initiative founded to advance the Gospel, build communities of faith, and develop people spiritually.
 
 ---
 
-## 💡 Selected Projects & Product Ecosystem
+## 💡 Selected Projects & Products
 
-Some of the products, platforms, and initiatives I've worked on or explored:
+Some of the products, platforms, and technology initiatives I've built or contributed to:
 
 | Project | Description | Domain |
 |---|---|---|
 | **Tazama Config Service** | Configuration management service within an open-source financial crime monitoring ecosystem. | FinTech / Open Source |
-| **OBS – Octopus Business Script** | A modular business platform supporting services, APIs, add-ons, themes, and extensible integrations. | SaaS / Business Software |
-| **OBSLink** | Deployment automation infrastructure for OBS installations and cPanel environments. | Developer Tools |
-| **Unique Ride** | Cross-platform mobile ride-hailing application. | Mobility / Mobile |
+| **Octopus Business Script (OBS)** | A modular business platform supporting services, APIs, add-ons, themes, and extensible integrations. | SaaS / Business Software |
 | **ZeeTen Pay** | Financial technology initiative focused on digital payments and financial services. | FinTech |
 | **CashHarp** | Mobile money and financial services application initiative targeting African markets. | FinTech |
-| **T1 Hotel Management System** | Hotel management software for hospitality businesses. | Hospitality / SaaS |
 | **ZeroTen Cloud** | Cloud infrastructure and computing services. | Cloud Computing |
-| **Enrigo** | Logistics aggregation platform concept connecting logistics providers and customers. | Logistics / SaaS |
+| **ZeroTen Host** | Web hosting infrastructure and services. | Web Hosting |
+| **TopTrends Nigeria** | Digital news and media platform covering current affairs, politics, business, and trending stories. | Digital Media |
 
 I enjoy building products across different industries because I believe great software engineering principles can be applied to almost any industry.
+
+---
+
+## 🌐 My Digital Ecosystem
+
+Here are the websites and platforms associated with my work, businesses, and initiatives.
+
+| Website | Purpose |
+|---|---|
+| [omechukwuemeka.com](https://omechukwuemeka.com) | Personal website and professional portfolio |
+| [codewithome.com](https://codewithome.com) | Coding education, tutorials, and developer resources |
+| [zerotenweb.com.ng](https://zerotenweb.com.ng) | ZeroTen Technologies Ltd – Nigeria |
+| [zerotenweb.co.uk](https://zerotenweb.co.uk) | ZeroTen Technologies UK Ltd |
+| [zerotencloud.com](https://zerotencloud.com) | Cloud infrastructure services |
+| [zerotenhost.com](https://zerotenhost.com) | Web hosting services |
+| [toptrends.com.ng](https://toptrends.com.ng) | TopTrends Nigeria – Digital news and media |
+| [learncoding.com.ng](https://learncoding.com.ng) | Coding education and programming training |
+| [rhemaparish.org](https://rhemaparish.org) | Rhema Parish Worldwide |
 
 ---
 
@@ -188,6 +231,7 @@ My areas of interest include:
 - **API Architecture:** Developing secure, reusable, and scalable APIs.
 - **Developer Infrastructure:** Deployment automation, configuration management, and software delivery.
 - **Blockchain & Web3:** Exploring decentralized systems and emerging financial technologies.
+- **Artificial Intelligence:** Exploring AI-powered applications, intelligent automation, and next-generation software products.
 
 ---
 
@@ -195,7 +239,7 @@ My areas of interest include:
 
 I am constantly exploring opportunities to build software products that can become essential tools for individuals and businesses.
 
-My current areas of interest include:
+My areas of interest include:
 
 1. Financial technology and digital banking infrastructure.
 2. Artificial intelligence and AI-powered applications.
@@ -209,6 +253,25 @@ My current areas of interest include:
 10. Scalable digital platforms for emerging markets.
 
 I am especially interested in products that solve recurring problems, have strong product-market fit, and can grow into sustainable technology businesses.
+
+---
+
+## 🎓 Education, Knowledge Sharing & Developer Community
+
+I believe knowledge should be shared and that software engineering skills should be accessible to people regardless of their background.
+
+Through my coding education initiatives, I focus on:
+
+- Teaching programming and software development.
+- Helping beginners become practical developers.
+- Exploring how AI can accelerate software development.
+- Creating educational resources for aspiring engineers.
+- Encouraging entrepreneurship through technology.
+
+Websites:
+
+- [Code With Ome](https://codewithome.com)
+- [LearnCoding Nigeria](https://learncoding.com.ng)
 
 ---
 
@@ -259,7 +322,7 @@ Outside software engineering, I am passionate about:
 
 - Christian ministry and spiritual leadership.
 - Entrepreneurship and building sustainable businesses.
-- Leadership and organizational development.
+- Leadership and organisational development.
 - Innovation and emerging technologies.
 - Education and empowering the next generation.
 - Building institutions that outlive their founders.
